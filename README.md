@@ -13,7 +13,6 @@ I use data to answer business and economic questions: where inventory runs short
 
 | Project | Question | Methods | Tools |
 |---|---|---|---|
-| [Who Marries Whom?](https://github.com/Dammyjb/assortative-mating) | Do Americans marry within their education level, and does that make household income inequality worse? (1960–2023) | Weighted survey microdata, permutation tests, Gini index counterfactuals | Python, pandas, IPUMS Census/ACS |
 | [Supply Chain & Inventory Analytics](https://github.com/Dammyjb/Operations-Analytics-Project) | Which warehouses are short on stock, which products are overstocked, and how often do deliveries arrive late? | Relational database design, ETL pipeline, SQL reporting, dashboards | SQL Server (T-SQL), Python, SQLAlchemy, Docker |
 | [Colorado Housing Prices](https://github.com/Dammyjb/Housing-Analyses) | What drives residential sale prices in Boulder County? | Multiple regression with interactions, residual diagnostics, bootstrap and permutation inference | R, Shiny, tidyverse |
 | [Allofood](https://github.com/Dammyjb/allofood) | How can food businesses route surplus food to donation instead of landfill? | AI classification, facility mapping, impact tracking. Hackathon build | Next.js, TypeScript, Claude API |
